@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Plan smarter. Borrow better. Calculate your monthly loan EMI, total interest and repayment in Indian rupees with EMIFlow’s free, simple loan calculator." />
+    <meta name="theme-color" content="#2457a3" />
+    <script>
+      try {
+        const savedTheme = localStorage.getItem('emiflow-theme')
+        document.documentElement.dataset.theme = savedTheme === 'light' || savedTheme === 'dark'
+          ? savedTheme
+          : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      } catch {
+        document.documentElement.dataset.theme = 'light'
+      }
+    </script>
+    <title>EMIFlow — Loan EMI Calculator | Plan smarter. Borrow better.</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

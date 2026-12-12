@@ -1,0 +1,8 @@
+.footer { border-top: 1px solid var(--border); background: var(--surface); }
+.inner { max-width: 1184px; margin: 0 auto; padding: 22px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; flex-shrink: 0; font-family: var(--font-heading); font-size: 14px; color: var(--heading); }
+.brand strong { font-weight: 600; }
+.brand span { color: var(--label); }
+.inner > p { max-width: 650px; font-size: 14px; line-height: 1.6; color: var(--text); }
+@media (max-width: 800px) { .inner { align-items: flex-start; flex-direction: column; gap: 12px; } }
+@media (max-width: 600px) { .inner { padding: 20px; } }

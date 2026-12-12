@@ -1,0 +1,30 @@
+.card { min-width: 0; padding: 24px 28px; background: var(--surface); display: flex; flex-direction: column; }
+.card form { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+.heading > div { display: flex; align-items: center; gap: 10px; }
+.heading h2 { font-weight: 600; letter-spacing: -.4px; }
+.headingIcon { display: flex; color: var(--accent-text); }
+.reset { display: flex; align-items: center; justify-content: center; gap: 6px; font-family: var(--font-heading); font-size: 14px; min-height: 44px; border: 0; border-radius: 8px; background: transparent; color: var(--label); padding: 0 10px; }
+.reset:hover { color: var(--accent-text); background: var(--light-blue); }
+.field { margin-top: 16px; }
+.labelRow { display: flex; justify-content: space-between; align-items: center; min-height: 28px; margin-bottom: 4px; gap: 8px; }
+.labelRow label { font-weight: 600; }
+.inputWrap { display: flex; align-items: center; height: 48px; border: 1px solid var(--input-border); border-radius: 10px; background: var(--input-surface); padding: 0 15px; gap: 10px; transition: border-color .15s, box-shadow .15s; }
+.inputWrap:hover { border-color: var(--input-border-hover); }
+.inputWrap:focus-within { border-color: var(--focus); outline: 2px solid var(--focus); outline-offset: 2px; }
+.inputWrap input { width: 100%; min-width: 0; border: 0; background: transparent; padding: 10px 0; outline: 0; color: var(--text); font-family: var(--font-body); font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.prefix { font-size: 19px; color: var(--muted); }
+.suffix { font-family: var(--font-heading); font-size: 14px; color: var(--label); white-space: nowrap; }
+.range { display: block; appearance: none; width: 100%; margin: 4px 0 0; height: 28px; background: transparent; cursor: pointer; --range-progress: 0%; }
+.range::-webkit-slider-runnable-track { height: 6px; border-radius: 8px; background: linear-gradient(to right, var(--control-blue) var(--range-progress), var(--range-track) var(--range-progress)); }
+.range::-moz-range-track { height: 6px; border-radius: 8px; background: linear-gradient(to right, var(--control-blue) var(--range-progress), var(--range-track) var(--range-progress)); }
+.range::-webkit-slider-thumb { appearance: none; height: 20px; width: 20px; margin-top: -7px; background: var(--control-blue); border: 3px solid white; border-radius: 50%; box-shadow: 0 0 0 1px var(--control-blue), 0 2px 5px rgb(36 87 163 / 14%); }
+.range::-moz-range-thumb { height: 14px; width: 14px; background: var(--control-blue); border: 3px solid white; border-radius: 50%; box-shadow: 0 0 0 1px var(--control-blue); }
+.rangeLabels { display: flex; justify-content: space-between; color: var(--label); font-family: var(--font-heading); font-size: 14px; }
+.unitToggle { display: flex; padding: 3px; gap: 2px; background: var(--toggle-bg); border-radius: 9px; }
+.unitToggle button { border: 0; background: transparent; border-radius: 5px; padding: 0 12px; min-height: 40px; font-family: var(--font-heading); font-size: 14px; font-weight: 500; color: var(--label); }
+.unitToggle button[aria-pressed='true'] { background: var(--selected-bg); color: var(--accent-text); box-shadow: 0 1px 3px rgb(0 0 0 / 10%); }
+.unitToggle button:disabled { opacity: .55; }
+.invalid { border-color: var(--error); }
+.error { margin-top: 8px; color: var(--error); line-height: 1.5; }
+@media (max-width: 600px) { .card { padding: 22px; } .heading, .labelRow { flex-wrap: wrap; } .field { margin-top: 23px; } .range { height: 44px; margin-top: 3px; } }
